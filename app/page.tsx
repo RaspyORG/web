@@ -7,7 +7,7 @@ export default function HomePage() {
       <div className="container mx-auto px-4 py-16">
         <div className="max-w-4xl mx-auto text-center space-y-8">
           <div className="space-y-4">
-            <h1 className="text-5xl font-bold tracking-tight">MDOT Verification Server</h1>
+            <h1 className="text-5xl font-bold tracking-tight">Raspy Web</h1>
             <p className="text-xl text-muted-foreground">Secure Roblox to Discord verification powered by OAuth 2.0</p>
           </div>
 
